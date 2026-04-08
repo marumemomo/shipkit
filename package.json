@@ -1,0 +1,23 @@
+{
+  "name": "shipkit",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MCP server for iOS app shipping — screenshot, metadata, submit-review",
+  "bin": {
+    "shipkit": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "inspect": "npx @modelcontextprotocol/inspector"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zx": "^8.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
